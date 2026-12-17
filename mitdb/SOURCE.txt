@@ -1,0 +1,7 @@
+Records 100, 106, 201 and 207 are unmodified copies from the MIT-BIH Arrhythmia Database:
+https://physionet.org/content/mitdb/1.0.0/
+License: Open Data Commons Attribution License v1.0
+
+Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia Database.
+IEEE Eng in Med and Biol 20(3):45-50 (May-June 2001).
+Goldberger AL, et al. PhysioBank, PhysioToolkit, and PhysioNet. Circulation 101(23):e215-e220 (2000).
